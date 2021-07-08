@@ -7,7 +7,7 @@ Now you have learned many Kubernetes recourses, in this exercise, you will deplo
 * * label: tier: test
 
 * a deployment:
-* * image: buinhattruong/techtrends
+* * image: buinhattruong/techtrends:v1.0.0
 * * name: techtrends
 * * namespace: default
 * * replicas: 3
