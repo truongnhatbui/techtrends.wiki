@@ -24,13 +24,13 @@ How to use Docker to create an image and how to deploy an application to Kuberne
 **Dockerfile**
 
 To construct a Dockerfile, it is necessary to use the pre-defined instructions, such as:
-
-`FROM -  to set the base image
-`RUN - to execute a command
-`COPY & ADD  - to copy files from host to the container
-`CMD - to set the default command to execute when the container starts
-`EXPOSE - to expose an application port
-
+```
+FROM -  to set the base image
+RUN - to execute a command
+COPY & ADD  - to copy files from host to the container
+CMD - to set the default command to execute when the container starts
+EXPOSE - to expose an application port
+```
 Below is an example of a Dockerfile that targets to package a Python hello-world application:
 
 `# set the base image. Since we're running `
