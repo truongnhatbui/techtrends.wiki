@@ -82,4 +82,3 @@ To pull an image from DockerHub, use the following command:
 ```
 docker pull NAME[:TAG]
 ```
-;
