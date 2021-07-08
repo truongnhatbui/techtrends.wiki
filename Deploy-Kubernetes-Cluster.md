@@ -11,7 +11,7 @@ Note: Make sure to have VirtualBox 6.1.16 or higher installed.
 # Task List - Follow the 7 easy steps 
 
 ## Step 1 - Install <a target="_blank" href="https://www.vagrantup.com/">vagrant</a> on your machine
-## Step 2 - Clone the <a target="_blank" href="https://github.com/truongnhatbui/techtrends">course repository</a> using git commands
+## Step 2 - Clone the <a target="_blank" href="https://github.com/truongnhatbui/techtrends">techtrends repository</a> using git commands
 
 ```
 HTTPS
