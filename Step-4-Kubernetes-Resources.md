@@ -2,25 +2,25 @@
 
 Now you have learned many Kubernetes recourses, in this exercise, you will deploy the following resources using the kubectl command.
 
-a namespace
-name: default
-label: tier: test
+* a namespace
+* * name: default
+* * label: tier: test
 
-a deployment:
-image: techtrends:alpine
-name: techtrends
-namespace: default
-replicas: 3
-labels: app: techtrends, tag: alpine
+* a deployment:
+* * image: techtrends:alpine
+* * name: techtrends
+* * namespace: default
+* * replicas: 3
+* * labels: app: techtrends, tag: alpine
 
-a service:
-expose the above deployment on port 8111
-namespace: default
+* a service:
+* * expose the above deployment on port 8111
+* * namespace: default
 
-a configmap:
-name: techtrends-version
-containing key-value pair: version=alpine
-namespace: default
+* a configmap:
+* * name: techtrends-version
+* * containing key-value pair: version=alpine
+* * namespace: default
 
 Note: Nginx is one of the public Docker images, that you can access and use for your exercises or testing purposes.
 
