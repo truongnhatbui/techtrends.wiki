@@ -7,22 +7,20 @@ Now you have learned many Kubernetes recourses, in this exercise, you will deplo
 * * label: tier: test
 
 * a deployment:
-* * image: techtrends:alpine
+* * image: buinhattruong/techtrends
 * * name: techtrends
 * * namespace: default
 * * replicas: 3
-* * labels: app: techtrends, tag: alpine
+* * labels: app: techtrends, tag: techtrends
 
 * a service:
 * * expose the above deployment on port 8111
 * * namespace: default
 
 * a configmap:
-* * name: techtrends-version
-* * containing key-value pair: version=alpine
+* * name: techtrends
+* * containing key-value pair: version=techtrends
 * * namespace: default
-
-Note: Nginx is one of the public Docker images, that you can access and use for your exercises or testing purposes.
 
 Below is a snippet creating a namespace and labeling it, a deployment, a service, and a configmap using the kubectl operations.
 
@@ -37,13 +35,16 @@ kubectl label ns default tier=test
 # create a techtrends Deployment in namespace `default`
 kubectl create deploy techtrends --image=buinhattruong/techtrends:v1.0.0 -n default
 
+# create the techtrends deployment 
+kubectl create deploy techtrends --image=buinhattruong/techtrends:v1.0.0  --replicas=3 --namespace default
+
 # label the deployment
-kubectl label deploy techtrends app=techtrends tag=alpine --namespace default
+kubectl label deploy techtrends app=techtrends tag=techtrends --namespace default
 
 # expose the nginx-alpine deployment, which will create a service
 kubectl expose deployment techtrends --port=8111 --namespace default
 
 # create a config map
-kubectl create configmap techtrends-version --from-literal=version=alpine --namespace default
+kubectl create configmap techtrends --from-literal=version=techtrends --namespace default
 ```
 Spoiler alert: in the next section, you will learn and practice how to deploy Kubernetes resources using a different approach.
