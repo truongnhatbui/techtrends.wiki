@@ -117,6 +117,42 @@ _Example output from a Flask application_
    Use a production WSGI server instead.
  * Debug mode: off
 
+**Docker Registry**
+
+To tag an existing image on the local machine, the docker tag command is available. Below is the syntax for this command:
+
+```
+# tag an image
+# SOURCE_IMAGE[:TAG]  - required and the tag is optional; define the name of an image on the current machine 
+# TARGET_IMAGE[:TAG] -  required and the tag is optional; define the repository, name, and version of an image
+docker tag SOURCE_IMAGE[:TAG] TARGET_IMAGE[:TAG]
+```
+
+For example, to tag the Python hello-world application, to be pushed to a repository in DockerHub, the following command can be used:
+
+```
+# tag the `python-helloworld` image, to be pushed 
+# in the `pixelpotato` repository, with the `python-helloworld` image name
+# and version `v1.0.0`
+docker tag python-helloworld pixelpotato/python-helloworld:v1.0.0
+```
+
+Once the image is tagged, the final step is to push the image to a registry. For this purpose, the docker push command can be used. Below is the syntax for this command:
+
+```
+# push an image to a registry 
+# NAME[:TAG] - required and the tag is optional; name, set the image name to be pushed to the registry
+docker push NAME[:TAG]
+```
+
+For example, to push the Python hello-world application to DockerHub, the following command can be used:
+
+```
+# push the `python-helloworld` application in version v1.0.0 
+# to the `pixelpotato` repository in DockerHub
+docker push pixelpotato/python-helloworld:v1.0.0
+```
+
 ## Container Orchestration with Kubernetes
 
 ## Kubernetes Resources
