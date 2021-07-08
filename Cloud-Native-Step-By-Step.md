@@ -78,6 +78,45 @@ docker build -t python-helloworld .
 # build an image using the Dockerfile from the `lesson1/python-app` directory
 docker build -t python-helloworld lesson1/python-app
 ```
+
+Before distributing the Docker image to a wider audience, it is paramount to test it locally and verify if it meets the expected behavior. To create a container using an available Docker image, the docker run command is available. Below is the syntax for this command:
+
+```
+# execute an image
+# OPTIONS - optional;  define extra configuration
+# IMAGE -  required; provides the name of the image to be executed
+# COMMAND and ARGS - optional; instruct the container to run specific commands when it starts 
+docker run [OPTIONS] IMAGE [COMMAND] [ARG...]
+
+# Where OPTIONS can be:
+-d, --detach - run in the background 
+-p, --publish - expose container port to host
+-it - start an interactive shell
+
+# Find all valid options for this command 
+docker run --help
+```
+For example, to run the Python hello-world application, using the created image, the following command can be used:
+
+_Note: To access the application in a browser, we need to bind the Docker container port to a port on the host or local machine. In this case, 5111 is the host port that we use to access the application e.g. http://127.0.0.1:5111/. The 5000 is the container port that the application is listening to for incoming requests._
+
+```
+# run the `python-helloworld` image, in detached mode and expose it on port `5111`
+docker run -d -p 5111:5000 python-helloworld
+```
+
+To retrieve the Docker container logs use the docker logs {{ CONTAINER_ID }} command. For example:
+
+```
+docker logs 95173091eb5e
+```
+_Example output from a Flask application_
+ * Serving Flask app "app" (lazy loading)
+ * Environment: production
+   WARNING: This is a development server. Do not use it in a production deployment.
+   Use a production WSGI server instead.
+ * Debug mode: off
+
 ## Container Orchestration with Kubernetes
 
 ## Kubernetes Resources
