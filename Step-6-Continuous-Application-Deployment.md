@@ -12,7 +12,7 @@ Prepare the GitHub repository and application to test GitHub actions:
 
 # Exercise
 
-Create a new GitHub Actions in the /.github/workflows/docker-build.yml that will build and push the Docker image for a Python web application, with the following requirements:
+Create a new GitHub Actions in the /.github/workflows/docker-build.yml that will build and push the Docker image for a techtrends web application, with the following requirements:
 
 Image name: techtrends
 Tag: latest
