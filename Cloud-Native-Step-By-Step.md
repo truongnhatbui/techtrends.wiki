@@ -153,7 +153,30 @@ For example, to push the Python hello-world application to DockerHub, the follow
 docker push pixelpotato/python-helloworld:v1.0.0
 ```
 
-## Container Orchestration with Kubernetes
+## Create Vagrant Box And Install Kubernetes with k3s
+
+This demo is a step-by-step guide on how to create a vagrant box and install a Kubernetes cluster using k3s. To follow this demo, reference the Vagrantfile from the course repository.
+
+A nice introduction to Vagrant can be found in this article
+
+Before following the demo:
+
+1. Make sure to have VirtualBox 6.1.16 or higher installed.
+2. You also need to install vagrant on your machine.
+
+Throughout the demo, the following kubectl commands are used:
+
+```
+# Inspect available vagrant boxes 
+vagrant status 
+
+# create a vagrant box using the Vagrantfile in the current directory
+vagrant up
+
+# SSH into the vagrant box
+# Note: this command uses the .vagrant folder to identify the details of the vagrant box
+vagrant ssh
+```
 
 ## Kubernetes Resources
 
