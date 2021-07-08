@@ -1,0 +1,1 @@
+Cloud Foundry - an open-source PaaS offering, that can be hosted on any available infrastructure
