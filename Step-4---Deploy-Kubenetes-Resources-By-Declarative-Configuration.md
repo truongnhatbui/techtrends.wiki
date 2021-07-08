@@ -7,19 +7,19 @@ Kubernetes is widely known for its imperative and declarative management techniq
 * * label: tier: test
 
 * a deployment:
-* * image: techtrends:alpine
-* * name: techtrends-apline
+* * image: buinhattruong/techtrends:v1.0.0
+* * name: techtrends
 * * namespace: default
 * * replicas: 3
-* * labels: app: techtrends, tag: alpine
+* * labels: app: techtrends, tag: techtrends
 
 * a service:
 * * expose the above deployment on port 8111
 * * namespace: default
 
 * a configmap:
-* * name: techtrends-version
-* * containing key-value pair: version=alpine
+* * name: techtrends
+* * containing key-value pair: version=techtrends
 * * namespace: default
 
 ## Deployment YAML manifest
@@ -41,10 +41,10 @@ metadata:
 ## Define the desired configuration for the Deployment resource.
 spec:
   ## Set the number of replicas.
-  ## This will create a ReplicaSet that will manage 3 pods of the Go hello-world application.
+  ## This will create a ReplicaSet that will manage 3 pods of the techtrends application.
   replicas: 3
   ## Identify the pods managed by this Deployment using the following selectors.
-  ## In this case, all pods with the label `go-helloworld`.
+  ## In this case, all pods with the label `techtrends`.
   selector:
     matchLabels:
       app: techtrends
@@ -66,9 +66,9 @@ spec:
     spec:
       containers:
         ## Set the image to be executed inside the container and image pull policy
-        ## In this case, run the `techtrends` application in version v2.0.0 and
+        ## In this case, run the `techtrends` application in version v1.0.0 and
         ## only pull the image if it's not available on the current host.
-      - image: buinhattruong/techtrends:v2.0.0
+      - image: buinhattruong/techtrends:v1.0.0
         imagePullPolicy: IfNotPresent
         name: techtrends
         ## Expose the port the container is listening on.
