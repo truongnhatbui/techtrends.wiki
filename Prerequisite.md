@@ -1,0 +1,6 @@
+1. Python - [https://www.python.org/downloads/](https://www.python.org/downloads/)
+2. Git - [https://git-scm.com/downloads](https://git-scm.com/downloads)
+3. Docker - [https://docs.docker.com/get-docker/](https://docs.docker.com/get-docker/)
+4. Vagrant - [https://www.vagrantup.com/downloads](https://www.vagrantup.com/downloads)
+5. Virtual Box - [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
+6. Online Diagram - [https://app.diagrams.net/](https://app.diagrams.net/)
