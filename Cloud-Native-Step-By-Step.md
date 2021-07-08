@@ -1,4 +1,4 @@
-**PREREQUISITE**
+# PREREQUISITE
 
 1. Python - [https://www.python.org/downloads/](https://www.python.org/downloads/)
 2. Git - [https://git-scm.com/downloads](https://git-scm.com/downloads)
@@ -7,19 +7,18 @@
 5. Virtual Box - [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
 6. Online Diagram - [https://app.diagrams.net/](https://app.diagrams.net/)
 
-**Architecture Consideration for Cloud Native Applications**
+# Architecture Consideration for Cloud Native Applications
 
-Run 
+## Run 
 
 To run this application there are 2 steps required:
 
 1. Initialize the database by using the `python init_db.py` command. This will create or overwrite the `database.db` file that is used by the web application.
 2. Run the TechTrends application by using the `python app.py` command. The application is running on port `3111` and you can access it by querying the `http://127.0.0.1:3111/` endpoint.
 
-**Container Orchestration with Kubernetes**
-How to use Docker to create an image and how to deploy an application to Kubernetes.
+# Container Orchestration with Kubernetes
 
-1. Docker for Application Packaging
+## Docker for Application Packaging
 
 **Dockerfile**
 
@@ -52,11 +51,38 @@ RUN pip install -r requirements.txt
 # For example, start the `app.py` application.
 CMD [ "python", "app.py" ]
 ```
-2. Container Orchestration with Kubernetes
 
-3. Kubernetes Resources
+**Docker Image**
 
-4. Declarative Kubernetes Manifests
+A Docker image can be built from an existing Dockerfile using the docker build command. Below is the syntax for this command:
+```
+# build an image
+# OPTIONS - optional;  define extra configuration
+# PATH - required;  sets the location of the Dockefile and  any referenced files 
+docker build [OPTIONS] PATH
+
+# Where OPTIONS can be:
+-t, --tag - set the name and tag of the image
+-f, --file - set the name of the Dockerfile
+--build-arg - set build-time variables
+
+# Find all valid options for this command 
+docker build --help
+```
+For example, to build the image of the Python hello-world application from the Dockerfile, the following command can be used:
+
+```
+# build an image using the Dockerfile from the current directory
+docker build -t python-helloworld .
+
+# build an image using the Dockerfile from the `lesson1/python-app` directory
+docker build -t python-helloworld lesson1/python-app
+```
+## Container Orchestration with Kubernetes
+
+## Kubernetes Resources
+
+## Declarative Kubernetes Manifests
 
 ## Step 1 - LOGIN TO YOUR ENVIRONMENT
 Login to the SaaS URL with the JFrog Platform credentials provided to you by email.
