@@ -1,1 +1,2 @@
+If you think that the work I did, did help you and you want to help me keeping up this work, you are welcome to :star:STAR, :eyes:WATCH, :knife_fork_plate: FORK my applied cloud native project
 [Cloud Native Application Architecture](https://www.udacity.com/course/cloud-native-application-architecture-nanodegree--nd064)
