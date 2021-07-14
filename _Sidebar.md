@@ -2,6 +2,8 @@
 * [python](https://www.mediafire.com/file/1badoj8v3uifay5/beginners_python_cheat_sheet_pcc_all.pdf/file)
 * [kubernetes](https://www.mediafire.com/file/7caetcx8ldcvbv2/kubernetes-cheat-sheet_07182019.pdf/file)
 * [git](https://www.mediafire.com/file/gujjx450famchx1/all-in-one_git_cheatsheet_.pdf/file)
+* [vim](https://vim.rtorr.com/)
+* [docker](https://phoenixnap.com/kb/list-of-docker-commands-cheat-sheet)
 # Solved Issues
 * [Issues](https://www.mediafire.com/file/hqopo8quna4mmzd/solution_for_windows_with_ubuntu_errors.pptx/file)
 # EBooks
